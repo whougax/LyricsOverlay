@@ -7,6 +7,8 @@ import android.graphics.Paint
 import android.os.Build
 import android.view.View
 import android.widget.FrameLayout
+import com.example.liquidglass.GlassMaterial
+import com.example.liquidglass.LiquidGlassView
 
 // Liquid glass for our screens, with BitChord's values: a 40% tint of its own base colour,
 // a 24dp lens at the edge, 150% saturation, about 8dp blur and a 0.5dp rim.

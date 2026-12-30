@@ -8,6 +8,7 @@ import android.graphics.Paint
 import android.graphics.Shader
 import android.view.View
 import android.view.animation.AccelerateDecelerateInterpolator
+import kotlin.math.sin
 
 // Animated fluid blob background: several large, soft, organically moving gradient
 // blobs drifting slowly behind every glass surface. The motion is purely sinusoidal so it
@@ -59,8 +60,8 @@ class FluidBackground(c: Context) : View(c) {
         cv.drawColor(Color.rgb(8, 8, 14))
 
         for (b in blobs) {
-            val s = interpolator.interpolation((t * b.speedX + b.phase).sin() * 0.5f + 0.5f)
-            val s2 = interpolator.interpolation((t * b.speedY + b.phase + 1.0f).sin() * 0.5f + 0.5f)
+            val s = interpolator.getInterpolation((t * b.speedX + b.phase).sin() * 0.5f + 0.5f)
+            val s2 = interpolator.getInterpolation((t * b.speedY + b.phase + 1.0f).sin() * 0.5f + 0.5f)
             val cx = (b.cx + 0.18f * s) * w
             val cy = (b.cy + 0.18f * s2) * h
             val rx = b.rx * w
