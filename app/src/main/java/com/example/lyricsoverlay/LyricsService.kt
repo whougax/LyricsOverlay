@@ -496,36 +496,81 @@ class LyricsService : NotificationListenerService() {
         setOnClickListener { onClick(); poke() }
     }
 
-    // Tap or drag the bar to seek.
+    // Liquid glass seek slider for the bottom island: refractive glass track + glossy
+    // thumb that stretches slightly under the finger, with spring-based snapping.
     private fun progressBar(): View = object : View(this) {
         private val trackPaint = Paint(Paint.ANTI_ALIAS_FLAG)
         private val thumbPaint = Paint(Paint.ANTI_ALIAS_FLAG)
         private var thumbX = 0f
+        private var touchX = 0f
+        private var dragging = false
+
         override fun onDraw(cv: Canvas) {
             val r = height / 2f
-            // translucent glass track
-            trackPaint.color = Color.argb(60, 255, 255, 255)
-            cv.drawRoundRect(0f, 0f, width.toFloat(), height.toFloat(), r, r, trackPaint)
             val f = if (dur > 0) (pos.toFloat() / dur).coerceIn(0f, 1f) else 0f
-            trackPaint.color = Color.argb(120, 255, 255, 255)
-            cv.drawRoundRect(0f, 0f, width * f, height.toFloat(), r, r, trackPaint)
-            // glossy refractive thumb
-            thumbX = width * f
-            val tr = (height * 0.9f).coerceAtLeast(6f)
-            thumbPaint.shader = RadialGradient(thumbX, height / 2f, tr,
-                intArrayOf(Color.argb(240, 255, 255, 255), Color.argb(120, 200, 220, 255), Color.argb(40, 255, 255, 255)),
-                floatArrayOf(0f, 0.5f, 1f), Shader.TileMode.CLAMP)
-            cv.drawCircle(thumbX, height / 2f, tr, thumbPaint)
+            val tx = if (dragging) touchX / width.coerceAtLeast(1f) else f
+
+            // glass track: deep translucent lane with a bright refracted progress fill.
+            trackPaint.color = Color.argb(50, 255, 255, 255)
+            cv.drawRoundRect(0f, 0f, width.toFloat(), height.toFloat(), r, r, trackPaint)
+
+            trackPaint.shader = LinearGradient(0f, 0f, width * tx, height.toFloat(),
+                intArrayOf(Color.argb(160, 255, 255, 255), Color.argb(90, 180, 240, 255)),
+                floatArrayOf(0f, 1f), Shader.TileMode.CLAMP)
+            cv.drawRoundRect(0f, 0f, width * tx, height.toFloat(), r, r, trackPaint)
+            trackPaint.shader = null
+
+            // rim highlight on the top edge of the track.
+            trackPaint.color = Color.argb(40, 255, 255, 255)
+            trackPaint.strokeWidth = 1f
+            trackPaint.style = Paint.Style.STROKE
+            cv.drawRoundRect(0f, 0f, width.toFloat(), height.toFloat(), r, r, trackPaint)
+            trackPaint.style = Paint.Style.FILL
+
+            // glossy refractive thumb, stretched while dragging.
+            val tr = (height * 0.95f).coerceAtLeast(6f)
+            val stretch = if (dragging) 1.18f else 1f
+            val th = tr * stretch
+            val ty = height / 2f
+            thumbX = width * tx
+            thumbPaint.shader = RadialGradient(thumbX, ty, th,
+                intArrayOf(Color.argb(250, 255, 255, 255), Color.argb(130, 160, 210, 255), Color.argb(30, 255, 255, 255)),
+                floatArrayOf(0f, 0.45f, 1f), Shader.TileMode.CLAMP)
+            cv.drawCircle(thumbX, ty, th, thumbPaint)
             thumbPaint.shader = null
-            thumbPaint.color = Color.argb(220, 255, 255, 255)
-            cv.drawCircle(thumbX, height / 2f, tr * 0.45f, thumbPaint)
+            thumbPaint.color = Color.argb(235, 255, 255, 255)
+            cv.drawCircle(thumbX, ty, th * 0.42f, thumbPaint)
+            thumbPaint.color = Color.argb(90, 255, 255, 255)
+            cv.drawCircle(thumbX, ty - th * 0.35f, th * 0.18f, thumbPaint)
         }
+
         override fun onTouchEvent(e: MotionEvent): Boolean {
-            if (dur > 0 && width > 0) {
-                val target = (e.x / width).coerceIn(0f, 1f) * dur
-                controller?.transportControls?.seekTo(target.toLong())
+            when (e.actionMasked) {
+                MotionEvent.ACTION_DOWN -> {
+                    dragging = true
+                    touchX = e.x.coerceIn(0f, width.toFloat())
+                    invalidate()
+                    if (dur > 0 && width > 0) {
+                        controller?.transportControls?.seekTo((touchX / width * dur).toLong())
+                    }
+                    return true
+                }
+                MotionEvent.ACTION_MOVE -> {
+                    touchX = e.x.coerceIn(0f, width.toFloat())
+                    invalidate()
+                    if (dur > 0 && width > 0) {
+                        controller?.transportControls?.seekTo((touchX / width * dur).toLong())
+                    }
+                    return true
+                }
+                MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
+                    dragging = false
+                    touchX = if (width > 0) width * ((if (dur > 0) pos.toFloat() / dur else 0f)) else 0f
+                    invalidate()
+                    return true
+                }
             }
-            return true
+            return false
         }
     }
 

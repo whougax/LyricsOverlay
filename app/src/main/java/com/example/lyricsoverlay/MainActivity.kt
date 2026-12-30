@@ -93,6 +93,22 @@ class MainActivity : Activity() {
             addView(Ui.toggle(this@MainActivity, "Use my image", "bgCustom", false))
             addView(Ui.stepper(this@MainActivity, "Blur strength", "blurDp", 0, 60, 2, 28, "dp"))
         })
+        col.addView(Ui.section(this, "Liquid velvet colors") {
+            addView(Ui.colorRow(this@MainActivity, "Color 1 (crimson)", "velvet1", Color.parseColor("#8B1028")) { velvet.color1 = prefs.getInt("velvet1", Color.parseColor("#8B1028")); velvet.invalidate() })
+            addView(Ui.colorRow(this@MainActivity, "Color 2 (forest)", "velvet2", Color.parseColor("#123D2B")) { velvet.color2 = prefs.getInt("velvet2", Color.parseColor("#123D2B")); velvet.invalidate() })
+            addView(Ui.row(this@MainActivity, "Reset to defaults", Ui.text(this@MainActivity, "Reset", 15f, muted = true)).apply {
+                Ui.press(this)
+                setOnClickListener {
+                    prefs.edit()
+                        .putInt("velvet1", Color.parseColor("#8B1028"))
+                        .putInt("velvet2", Color.parseColor("#123D2B")).apply()
+                    velvet.color1 = Color.parseColor("#8B1028")
+                    velvet.color2 = Color.parseColor("#123D2B")
+                    velvet.invalidate()
+                }
+            })
+        })
+
         col.addView(Ui.section(this, "Text") {
             addView(Ui.stepper(this@MainActivity, "Size", "sp", 12, 80, 2, 28, "sp"))
             val sv = Ui.text(this@MainActivity, "", 15f, muted = true)
@@ -168,9 +184,14 @@ class MainActivity : Activity() {
         })
 
         val frame = FrameLayout(this)
-        // Animated fluid blob background sits behind every glass surface so their refraction,
-        // reflections and distortion visibly react to the moving blobs. No static gradient.
-        frame.addView(FluidBackground(this), FrameLayout.LayoutParams(-1, -1))
+        // Cinematic dual-tone liquid-velvet background sits behind every glass surface.
+        // Colors are user-configurable and persist; changing them updates live without
+        // restarting the animation.
+        val velvet = LiquidVelvetBackground(this).apply {
+            color1 = prefs.getInt("velvet1", Color.parseColor("#8B1028"))
+            color2 = prefs.getInt("velvet2", Color.parseColor("#123D2B"))
+        }
+        frame.addView(velvet, FrameLayout.LayoutParams(-1, -1))
         val th = Themes.themed(this)
         if (th != null) {
             frame.addView(ParticleView(this, th.particle, th.pColor).apply { ambient = true },
