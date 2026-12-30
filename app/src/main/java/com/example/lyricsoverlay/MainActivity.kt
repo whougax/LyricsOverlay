@@ -27,6 +27,7 @@ class MainActivity : Activity() {
     private var savedValue: TextView? = null
     private var styleValue: TextView? = null
     private var appliedTheme = 0
+    private lateinit var velvet: LiquidVelvetBackground
 
     private fun d(v: Int) = Ui.dp(this, v)
 
@@ -187,7 +188,7 @@ class MainActivity : Activity() {
         // Cinematic dual-tone liquid-velvet background sits behind every glass surface.
         // Colors are user-configurable and persist; changing them updates live without
         // restarting the animation.
-        val velvet = LiquidVelvetBackground(this).apply {
+        velvet = LiquidVelvetBackground(this).apply {
             color1 = prefs.getInt("velvet1", Color.parseColor("#8B1028"))
             color2 = prefs.getInt("velvet2", Color.parseColor("#123D2B"))
         }

@@ -508,13 +508,13 @@ class LyricsService : NotificationListenerService() {
         override fun onDraw(cv: Canvas) {
             val r = height / 2f
             val f = if (dur > 0) (pos.toFloat() / dur).coerceIn(0f, 1f) else 0f
-            val tx = if (dragging) touchX / width.coerceAtLeast(1f) else f
+            val tx = if (dragging) touchX / width.coerceAtLeast(1).toFloat() else f
 
             // glass track: deep translucent lane with a bright refracted progress fill.
             trackPaint.color = Color.argb(50, 255, 255, 255)
             cv.drawRoundRect(0f, 0f, width.toFloat(), height.toFloat(), r, r, trackPaint)
 
-            trackPaint.shader = LinearGradient(0f, 0f, width * tx, height.toFloat(),
+            trackPaint.shader = android.graphics.LinearGradient(0f, 0f, width * tx, height.toFloat(),
                 intArrayOf(Color.argb(160, 255, 255, 255), Color.argb(90, 180, 240, 255)),
                 floatArrayOf(0f, 1f), Shader.TileMode.CLAMP)
             cv.drawRoundRect(0f, 0f, width * tx, height.toFloat(), r, r, trackPaint)
