@@ -60,8 +60,8 @@ class FluidBackground(c: Context) : View(c) {
         cv.drawColor(Color.rgb(8, 8, 14))
 
         for (b in blobs) {
-            val s = interpolator.getInterpolation((t * b.speedX + b.phase).sin() * 0.5f + 0.5f)
-            val s2 = interpolator.getInterpolation((t * b.speedY + b.phase + 1.0f).sin() * 0.5f + 0.5f)
+            val s = interpolator.getInterpolation(kotlin.math.sin(t * b.speedX + b.phase) * 0.5f + 0.5f)
+            val s2 = interpolator.getInterpolation(kotlin.math.sin(t * b.speedY + b.phase + 1.0f) * 0.5f + 0.5f)
             val cx = (b.cx + 0.18f * s) * w
             val cy = (b.cy + 0.18f * s2) * h
             val rx = b.rx * w
