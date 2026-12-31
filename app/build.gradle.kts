@@ -60,7 +60,7 @@ android {
 dependencies {
     implementation("com.github.QWEA0:liquidglass:v2.0.11")
     implementation("dev.chrisbanes.haze:haze:2.3.0")
-    implementation("dev.chrisbanes.haze:haze-materials:2.3.0")
+    implementation("dev.chrisbanes.haze:haze-materials:1.7.3")
     // Jetpack Compose (needed by Haze) — kept scoped to the new LiquidGlass UI.
     implementation(platform("androidx.compose:compose-bom:2024.06.00"))
     implementation("androidx.compose.ui:ui")
