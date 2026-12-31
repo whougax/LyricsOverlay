@@ -59,14 +59,6 @@ android {
 
 dependencies {
     implementation("com.github.QWEA0:liquidglass:v2.0.11")
-    implementation("dev.chrisbanes.haze:haze:2.3.0")
-    implementation("dev.chrisbanes.haze:haze-materials:1.7.3")
-    // Jetpack Compose (needed by Haze) — kept scoped to the new LiquidGlass UI.
-    implementation(platform("androidx.compose:compose-bom:2024.06.00"))
-    implementation("androidx.compose.ui:ui")
-    implementation("androidx.compose.ui:ui-graphics")
-    implementation("androidx.compose.material3:material3")
-    implementation("androidx.compose.foundation:foundation")
     // Glass and background rendering are implemented in-project (AGSL RuntimeShader
     // on capable GPUs, layered fallback on Android 12 and weaker GPUs). The previous
     // LiquidGlass library dependency was removed because its lens refraction path
