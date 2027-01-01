@@ -1,0 +1,226 @@
+[
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_zenzai_itacha.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/zenzai_itacha.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_amazdoom_right.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/amazdoom_right.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable-nodpi_logo_mark.png.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable-nodpi/logo_mark.png"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_amazdoom_left_outline.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/amazdoom_left_outline.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_bebas_neue.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/bebas_neue.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_zenzai_itache_1.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/zenzai_itache_1.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_volume.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_volume.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_zenzai_itache.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/zenzai_itache.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_jujutsu_kaisen.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/jujutsu_kaisen.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_hugh_is_life.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/hugh_is_life.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_zenzai_itacha_1.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/zenzai_itacha_1.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_heart.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_heart.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable-nodpi_logo_fg.png.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable-nodpi/logo_fg.png"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_autography.otf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/autography.otf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_amazdoom_right_outline.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/amazdoom_right_outline.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_aqila_demo.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/aqila_demo.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_prev.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_prev.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_min.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_min.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_pause.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_amazdoom_left.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/amazdoom_left.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_ghastly_panic.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/ghastly_panic.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_delete.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_edition.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/edition.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_annabel.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/annabel.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_amazdoom_right2.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/amazdoom_right2.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_god_of_war.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/god_of_war.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_shuffle.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_shuffle.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_logo.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_cloister_black.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/cloister_black.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_joejack.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/joejack.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_sons_of_pain.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/sons_of_pain.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_stop.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_stop.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_shaxizor.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/shaxizor.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_repeat.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_repeat.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_app_logo.jpg.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/app_logo.jpg"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_play.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_over_there.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/over_there.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_melons.otf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/melons.otf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_unlock.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_unlock.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_cowboy_movie.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/cowboy_movie.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_love.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/love.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_martyric.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/martyric.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_loverine.otf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/loverine.otf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_hamston.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/hamston.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/raw_opening.wav.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/raw/opening.wav"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_lock.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_close.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_metrim_letter.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/metrim_letter.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/drawable_ic_next.xml.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/drawable/ic_next.xml"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_harry_p.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/harry_p.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_blacklisted.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/blacklisted.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_go3v2.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/go3v2.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_amazdoom_left2.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/amazdoom_left2.ttf"
+    },
+    {
+        "merged": "com.example.lyricsoverlay.app-debug-12:/font_social_shapes.ttf.flat",
+        "source": "com.example.lyricsoverlay.app-main-14:/font/social_shapes.ttf"
+    }
+]

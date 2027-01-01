@@ -21,7 +21,7 @@ class VelvetMirror(c: Context, private val source: SurfaceView) : View(c) {
     private val tick = object : Runnable {
         override fun run() {
             grab()
-            handler.postDelayed(this, 33)
+            handler.postDelayed(this, 50)
         }
     }
 
